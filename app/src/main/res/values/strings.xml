@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TimeShift</string>
+    <string name="widget_name">Képernyőidő</string>
+    <string name="widget_description">Képernyő-kikapcsolási idő vezérlése a kezdőképernyőről</string>
+    <string name="widget_default_value">--</string>
+    <string name="permission_required">Engedélyezd a rendszerbeállítások módosítását</string>
+    <string name="permission_already_granted">A jogosultság már engedélyezve van</string>
+    <string name="permission_granted">Jogosultság megadva</string>
+    <string name="permission_denied">A jogosultság nincs megadva</string>
+</resources>

@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+color widget_background
+color widget_value
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable widget_background
+id widget_container
+id widget_timeout_value
+layout widget_screen_timeout
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string permission_already_granted
+string permission_denied
+string permission_granted
+string permission_required
+string widget_default_value
+string widget_description
+string widget_name
+style Theme.TimeShift
+xml screen_timeout_widget_info

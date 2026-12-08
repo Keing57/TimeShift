@@ -1,0 +1,4 @@
+com.timeshift.app.test.app-androidTest-0 C:\Users\0507b\Desktop\TimeShift\app\build\generated\res\resValues\androidTest\debug
+com.timeshift.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\0507b\Desktop\TimeShift\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.timeshift.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\0507b\Desktop\TimeShift\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.timeshift.app.test.app-debugAndroidTest-3 C:\Users\0507b\Desktop\TimeShift\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

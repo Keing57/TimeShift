@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.9.1" type="partial_results">
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.action.MANAGE_WRITE_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/timeshift/app/widget/TimeoutWidgetProvider.kt"
+                            line="72"
+                            column="22"
+                            startOffset="2197"
+                            endLine="75"
+                            endColumn="10"
+                            endOffset="2318"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.timeshift.app.MainActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.timeshift.app.widget.TimeoutWidgetProvider"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="color[ic_launcher_background(U),widget_background(U),widget_value(U)],drawable[ic_launcher_background(U),ic_launcher_foreground(U),widget_background(U)],id[widget_container(U),widget_timeout_value(U)],layout[widget_screen_timeout(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U),widget_name(U),widget_default_value(U),widget_description(U),permission_required(U),permission_already_granted(U),permission_granted(U),permission_denied(U)],style[Theme_TimeShift(U)],xml[screen_timeout_widget_info(U)];3^0,5^1,8^5^d^2,9^3^4,a^3^4,14^e^8;;;"/>
+    </map>
+
+</incidents>
