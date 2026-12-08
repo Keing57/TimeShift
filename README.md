@@ -1,14 +1,14 @@
-# WakeCycle — Screen Timeout Widget for Android
+# TimeShift — Screen Timeout Widget for Android
 
-**WakeCycle** is a lightweight, minimalist Android home screen widget that lets you cycle through screen timeout durations with a single tap—without ever opening your device's system settings.
+**TimeShift** is a lightweight, minimalist Android home screen widget that lets you cycle through screen timeout durations with a single tap—without ever opening your device's system settings.
 
 ---
 
-## Why WakeCycle?
+## Why TimeShift?
 
 Whether you are a **university student typing up lecture notes on your phone**, **reviewing study materials during your daily commute**, or following a recipe, having your screen constantly dim and lock every 30 seconds is frustrating. Diving into *Settings → Display → Screen timeout* every time you switch tasks breaks your focus.
 
-WakeCycle puts a clean, high-contrast toggle right on your home screen so you can keep your display awake when you need it, and quickly switch back to save battery when you're done.
+TimeShift puts a clean, high-contrast toggle right on your home screen so you can keep your display awake when you need it, and quickly switch back to save battery when you're done.
 
 ---
 
@@ -40,13 +40,13 @@ WakeCycle puts a clean, high-contrast toggle right on your home screen so you ca
 4. Transfer `app-debug.apk` to your Android device and install it.
 
 ### 2. Grant System Permission
-1. Launch the **WakeCycle** app once from your app drawer.
+1. Launch the **TimeShift** app once from your app drawer.
 2. You will be automatically redirected to Android's **Modify system settings** screen—toggle the permission **ON**.
-   > **Note for Android 13+ (Samsung, Xiaomi, Pixel, etc.):** If the toggle is grayed out due to *Restricted Settings*, open **Settings → Apps → WakeCycle**, tap the **three-dot menu (⋮)** in the top-right corner, and select **Allow restricted settings**.
+   > **Note for Android 13+ (Samsung, Xiaomi, Pixel, etc.):** If the toggle is grayed out due to *Restricted Settings*, open **Settings → Apps → TimeShift**, tap the **three-dot menu (⋮)** in the top-right corner, and select **Allow restricted settings**.
 
 ### 3. Add to Home Screen
 1. Long-press an empty space on your home screen and open **Widgets**.
-2. Find **WakeCycle** and drag it onto your home screen (`1x1` or `2x2`).
+2. Find **TimeShift** and drag it onto your home screen (`1x1` or `2x2`).
 3. Tap the widget anytime to cycle through `30mp` (`30s`), `1p` (`1m`), `5p` (`5m`), and `10p` (`10m`).
 
 ---
